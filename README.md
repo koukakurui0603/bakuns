@@ -1,8 +1,3 @@
----
-title: Mad Fandom System (MFS) / 虚構型SNS『ばくんす』導入・運用マニュアル
-lang: ja
----
-
 # Mad Fandom System (MFS) / 虚構型SNS『ばくんす』導入・運用マニュアル
 
 **Mad Fandom System（通称：ばくんす）** は、「この世に存在しないファンダム（界隈）をまるごと作り出す」自分専用の完全鍵付き・小説投稿SNS風Webアプリです。
