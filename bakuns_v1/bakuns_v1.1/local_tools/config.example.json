@@ -1,0 +1,7 @@
+{
+  "llm_endpoint": "http://127.0.0.1:1235/v1/chat/completions",
+  "llm_model": "",
+  "mfs_api_url": "https://あなたのドメイン/xxx/api.php",
+  "api_token": "",
+  "stamps": ["尊い", "神", "滾る", "しんどい", "泣", "神がとう", "無理", "天才", "ありがとう", "好き"]
+}
